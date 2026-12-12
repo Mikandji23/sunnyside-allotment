@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#bbdefb"/>
+  <rect y="180" width="600" height="220" fill="#6d4c41"/>
+  <rect x="40" y="200" width="150" height="110" fill="#8d6e63"/><rect x="215" y="200" width="150" height="110" fill="#8d6e63"/><rect x="390" y="200" width="170" height="110" fill="#8d6e63"/><g fill="#43a047"><circle cx="70" cy="215" r="12"/><circle cx="110" cy="215" r="12"/><circle cx="150" cy="215" r="12"/><circle cx="245" cy="215" r="12"/><circle cx="285" cy="215" r="12"/><circle cx="325" cy="215" r="12"/></g>
+  <rect y="340" width="600" height="60" fill="#1b5e20" opacity="0.85"/>
+  <text x="300" y="380" font-family="Arial, sans-serif" font-size="28" fill="white" text-anchor="middle">Allotment plots</text>
+</svg>
